@@ -16,10 +16,10 @@ futures-core = "0.3"
 libc = "0.2"
 ratatui = "0.30"
 rmcp = { version = "3", default-features = false, features = ["server", "transport-io"] }
-rusqlite = { version = "0.38", features = ["bundled"] }
+rusqlite = { version = "0.41", features = ["bundled"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = { version = "1", features = ["preserve_order"] }
-session-board = { git = "https://github.com/ContractorKeith/session-board", rev = "a07d02c6a0e86e107706bc6af37c97c4c3ac7b53" }
+session-board = { git = "https://github.com/ContractorKeith/session-board", rev = "45aaeb32d8437b9ece087847c6096ca2ca667f0f" }
 tokio = { version = "1", features = ["rt", "macros", "net", "io-util", "time", "signal", "sync", "process"] }
 toml = "0.9"
 toml_edit = "0.23"
